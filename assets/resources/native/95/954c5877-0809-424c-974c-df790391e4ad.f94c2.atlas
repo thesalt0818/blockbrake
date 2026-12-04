@@ -1,0 +1,47 @@
+line_clear.png
+size: 668, 274
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+glow
+rotate: false
+xy: 2, 4
+size: 664, 170
+orig: 664, 170
+offset: 0, 0
+index: -1
+line_frame
+rotate: false
+xy: 2, 176
+size: 584, 90
+orig: 584, 90
+offset: 0, 0
+index: -1
+spark
+rotate: false
+xy: 590, 176
+size: 32, 32
+orig: 32, 32
+offset: 0, 0
+index: -1
+shard_gold
+rotate: false
+xy: 626, 176
+size: 16, 10
+orig: 16, 10
+offset: 0, 0
+index: -1
+shard_white
+rotate: false
+xy: 646, 176
+size: 12, 7
+orig: 12, 7
+offset: 0, 0
+index: -1
+streak
+rotate: false
+xy: 2, 268
+size: 48, 6
+orig: 48, 6
+offset: 0, 0
+index: -1
